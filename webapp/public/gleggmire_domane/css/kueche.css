@@ -1,0 +1,138 @@
+/*******************************************************************************
+ * ↓↓↓ KUECHE ↓↓↓
+ * Layout für die Anzeige der Produkte auf der Küchen-Seite.
+ ******************************************************************************/
+
+/* Kopfbereich der Küchenseite */
+.kueche-hero {
+    margin-bottom: 60px;
+    text-align: center;
+}
+
+/* Abstand zwischen den einzelnen Produkt-Reihen */
+.kueche-list {
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+}
+
+/* Eine horizontale Produkt-Karte (Bild links, Text rechts) */
+.kueche-product-row {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    background: var(--bg-card);
+    padding: 30px;
+    border-radius: 30px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.05);
+    scroll-margin-top: 120px; /* Hält Abstand zum Header beim Klicken auf Anker-Links */
+}
+
+/* Container für das Küchen-Bild */
+.kueche-img-wrapper {
+    flex: 1;
+    height: 350px;
+    background: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+/* Passt das Bild in den Container an */
+.kueche-img-actual {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* Gestrichelte Platzhalter-Box, falls ein Bild fehlt */
+.kueche-img-missing {
+    text-align: center;
+    color: var(--text-muted);
+    border: 2px dashed var(--border-color);
+    padding: 50px;
+    border-radius: 20px;
+}
+
+/* Rechter Bereich der Produktreihe für Text und Buttons */
+.kueche-details {
+    flex: 1;
+    text-align: left;
+}
+
+/* Produktname */
+.kueche-title {
+    font-size: 2.2rem;
+    color: var(--text-main);
+    margin-bottom: 15px;
+}
+
+/* Produktbeschreibung */
+.kueche-desc {
+    font-size: 1.1rem;
+    color: var(--text-muted);
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+/* Roter, großer Produktpreis */
+.kueche-price {
+    font-size: 2rem;
+    color: #e3000f;
+    font-weight: 800;
+    margin-bottom: 30px;
+}
+
+/* Ordnet die beiden Kauf-Buttons (Kaufen & Warenkorb-Icon) nebeneinander an */
+.kueche-actions {
+    display: flex;
+    gap: 15px;
+}
+
+/* Formular für den Haupt-Kaufbutton (nimmt den meisten Platz ein) */
+.kueche-form-main {
+    flex: 1;
+}
+
+/* Roter "JETZT KAUFEN" Button */
+.kueche-btn-buy {
+    width: 100%;
+    background: #e3000f;
+    border: none;
+    color: white;
+    padding: 15px;
+    border-radius: 99px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+/* Formular für den kleinen, leisen Warenkorb-Button */
+.kueche-form-silent {
+    width: 60px;
+}
+
+/* Dunkelgrauer, kleiner Button mit dem Warenkorb-Icon */
+.kueche-btn-silent {
+    width: 100%;
+    height: 50px;
+    background: var(--bg-cart-btn);
+    border: 1px solid var(--border-cart-btn);
+    color: var(--text-main);
+    border-radius: 99px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Handy-Ansicht: Bild oben, Text und Buttons darunter */
+@media (max-width: 768px) {
+    .kueche-product-row {
+        flex-direction: column !important;
+    }
+}
+/*******************************************************************************
+ * ↑↑↑ KUECHE ↑↑↑
+ ******************************************************************************/

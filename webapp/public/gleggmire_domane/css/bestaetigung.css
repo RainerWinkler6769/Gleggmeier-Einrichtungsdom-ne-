@@ -1,0 +1,1610 @@
+/*******************************************************************************
+ * ↓↓↓ BESTELLBESTAETIGUNG ↓↓↓
+ * Styles für die Karte und das grüne Häkchen nach einem erfolgreichen Kauf.
+ ******************************************************************************/
+
+/* Hauptcontainer für die Erfolgsmeldung: zentriert, weißer Hintergrund, abgerundete Ecken */
+.order-success-card {
+    max-width: 600px;
+    margin: 80px auto;
+    text-align: center;
+    padding: 50px;
+    border-radius: 30px;
+    background: white;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.05);
+}
+
+/* Runder, hellgrüner Hintergrund für das Bestätigungs-Icon (Häkchen) */
+.success-icon-wrapper {
+    background: #dcfce7;
+    color: #166534;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px auto;
+}
+
+/* Überschrift der Erfolgsmeldung */
+.success-title {
+    color: #1e293b;
+    margin-bottom: 20px;
+}
+
+/* Fließtext der Erfolgsmeldung mit angenehmer Zeilenhöhe */
+.success-text {
+    color: #64748b;
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+/* Roter Button, um zurück zum Shop zu gelangen */
+.success-btn {
+    background: #e3000f;
+    color: white;
+    padding: 15px 40px;
+    border-radius: 99px;
+    text-decoration: none;
+    font-weight: bold;
+}
+/*******************************************************************************
+ * ↑↑↑ BESTELLBESTAETIGUNG ↑↑↑
+ ******************************************************************************/
+
+
+/*******************************************************************************
+ * ↓↓↓ FOOTER ↓↓↓
+ * Der dunkle Bereich ganz unten auf der Seite mit Links und Copyright.
+ ******************************************************************************/
+
+/* Dunkler Hintergrund und Abstände für den gesamten Footer-Bereich */
+.site-footer {
+    background: #1e293b;
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+    margin-top: 80px;
+}
+
+/* Abstand nach unten für die Link-Liste */
+.footer-links-container {
+    margin-bottom: 20px;
+}
+
+/* Horizontale Anordnung der Footer-Links via Flexbox */
+.footer-nav {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 0;
+}
+
+/* Standardfarbe für die Footer-Links (hellgrau) */
+.footer-link {
+    color: #cbd5e1;
+    text-decoration: none;
+}
+
+/* Kleinerer Text für das Copyright am Ende */
+.footer-copyright {
+    color: #64748b;
+    font-size: 0.9rem;
+    margin: 0;
+}
+/*******************************************************************************
+ * ↑↑↑ FOOTER ↑↑↑
+ ******************************************************************************/
+
+
+/*******************************************************************************
+ * ↓↓↓ HEADER ↓↓↓
+ * Globale Body-Einstellungen, das Logo und die obere Navigationsleiste (Sticky).
+ ******************************************************************************/
+
+/* Grundgerüst für die Seite: Setzt Schriftart, entfernt Standard-Ränder und erzwingt hellen Hintergrund */
+body {
+    background-color: #f8fafc !important; /* Erzwingt hellen Hintergrund */
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    color: #1e293b;
+}
+
+/* Oberer weißer Bereich, der das Logo enthält */
+header {
+    background: #ffffff;
+    padding: 30px 20px;
+    text-align: center;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+/* Styling für den großen, roten Marken-Schriftzug (Poco Domäne) */
+header .logo {
+    font-size: 2.5rem;
+    font-weight: 900;
+    color: #e3000f;
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: -1px;
+    display: inline-block;
+}
+
+/* Navigationsleiste: 'position: sticky' hält das Menü beim Scrollen oben am Rand fest */
+nav {
+    background: #ffffff;
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+/* Horizontale Zentrierung der Menüpunkte */
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0;
+}
+
+/* Link-Styling im Menü mit weichem Farb-Übergang beim Hovern */
+nav ul li a {
+    text-decoration: none;
+    color: #475569;
+    font-weight: 700;
+    font-size: 1rem;
+    transition: all 0.2s ease;
+}
+
+/* Rote Farbe beim Darüberscrollen mit der Maus */
+nav ul li a:hover {
+    color: #e3000f;
+}
+
+/* Spezieller, Button-ähnlicher Link für den Warenkorb im Menü */
+.nav-cart-link {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #f1f5f9;
+    padding: 10px 20px;
+    border-radius: 99px;
+    color: #1e293b !important;
+    border: 1px solid #e2e8f0;
+    transition: background 0.2s;
+}
+
+/* Leichte Abdunklung des Warenkorb-Buttons beim Hovern */
+.nav-cart-link:hover {
+    background: #e2e8f0;
+}
+
+/* Kleiner roter Kreis (Badge), der die Anzahl der Artikel im Warenkorb anzeigt */
+.cart-badge {
+    background: #e3000f;
+    color: #ffffff;
+    padding: 2px 10px;
+    border-radius: 99px;
+    font-size: 0.85rem;
+    font-weight: 800;
+}
+/*******************************************************************************
+ * ↑↑↑ HEADER ↑↑↑
+ ******************************************************************************/
+
+
+/*******************************************************************************
+ * ↓↓↓ IMPRESSUM ↓↓↓
+ * Layout für die Text-Karten und rechtlichen Abschnitte.
+ ******************************************************************************/
+
+/* Weißer Container für den Impressum-Text zur besseren Lesbarkeit */
+.impressum-card {
+    max-width: 800px;
+    margin: 40px auto;
+    background: white;
+    padding: 50px;
+    border-radius: 30px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.05);
+    text-align: left;
+}
+
+/* Hauptüberschrift mit einer roten Linie unten drunter */
+.impressum-title {
+    color: #1e293b;
+    margin-bottom: 30px;
+    border-bottom: 4px solid #e3000f;
+    display: inline-block;
+}
+
+/* Abstand zwischen den einzelnen rechtlichen Absätzen */
+.impressum-section {
+    margin-bottom: 30px;
+}
+
+/* Zwischenüberschriften im Impressum */
+.impressum-subtitle {
+    font-size: 1.2rem;
+    color: #1e293b;
+}
+
+/* Standard-Textfarbe im Impressum */
+.impressum-text {
+    color: #64748b;
+}
+
+/* Etwas kleinerer Text für längere rechtliche Hinweise (z.B. Disclaimer) */
+.impressum-text-small {
+    font-size: 0.9rem;
+    color: #64748b;
+    line-height: 1.6;
+}
+/*******************************************************************************
+ * ↑↑↑ IMPRESSUM ↑↑↑
+ ******************************************************************************/
+
+
+/*******************************************************************************
+ * ↓↓↓ INDEX ↓↓↓
+ * Startseite: Hero-Banner (dunkler Kasten oben), Abteilungskarten & Features.
+ ******************************************************************************/
+
+/* Großer, dunkler Begrüßungsbereich (Hero) ganz oben auf der Startseite */
+.index-hero {
+    background: #1e293b;
+    border-radius: 40px;
+    padding: 80px 40px;
+    color: white;
+    text-align: center;
+    margin-bottom: 60px;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Roter, halbtransparenter Deko-Kreis, der rechts oben aus dem Hero-Bereich ragt */
+.hero-bg-circle {
+    position: absolute;
+    top: -50px;
+    right: -50px;
+    width: 300px;
+    height: 300px;
+    background: #e3000f;
+    border-radius: 50%;
+    opacity: 0.2;
+    z-index: 0;
+}
+
+/* Stellt sicher, dass der Text über dem Deko-Kreis liegt */
+.hero-content {
+    position: relative;
+    z-index: 1;
+}
+
+/* Kleines rotes Label (z.B. "NEUE KOLLEKTION") über der Hauptüberschrift */
+.hero-badge {
+    background: #e3000f;
+    padding: 5px 15px;
+    border-radius: 50px;
+    font-weight: bold;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+}
+
+/* Die Hauptüberschrift auf der Startseite ("Wohnen zum Bestpreis") */
+.hero-title {
+    font-size: 4rem;
+    margin: 20px 0;
+    line-height: 1.1;
+}
+
+/* Färbt ein einzelnes Wort in der Überschrift gelb (Akzentfarbe) */
+.highlight-text {
+    color: #ffed00;
+}
+
+/* Einleitungstext unter der Hauptüberschrift */
+.hero-text {
+    font-size: 1.2rem;
+    color: #cbd5e1;
+    max-width: 600px;
+    margin: 0 auto 40px auto;
+}
+
+/* Container für die Buttons im Hero-Bereich */
+.hero-buttons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+/* Roter Haupt-Button (z.B. "JETZT SHOPPEN") */
+.btn-primary {
+    background: #e3000f;
+    color: white;
+    padding: 18px 40px;
+    border-radius: 99px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* Weißer Sekundär-Button (z.B. "KATALOG ANSEHEN") */
+.btn-light {
+    background: white;
+    color: #1e293b;
+    padding: 18px 40px;
+    border-radius: 99px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* Wrapper für den Bereich "Unsere Abteilungen" */
+.departments-section {
+    margin-bottom: 80px;
+}
+
+/* Überschrift "Unsere Abteilungen" */
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 2rem;
+}
+
+/* CSS-Grid für die Karten (bricht automatisch in neue Zeilen um, wenn wenig Platz ist) */
+.departments-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+/* Entfernt die Unterstreichung von Links, die um die Karten gelegt sind */
+.card-link {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Einzelne Kategorie-Karte (z.B. Wohnzimmer) */
+.department-card {
+    padding: 0;
+    overflow: hidden;
+    border-radius: 30px;
+    transition: transform 0.3s;
+}
+
+/* Die Karte vergrößert sich leicht beim Hovern */
+.department-card:hover {
+    transform: scale(1.02);
+}
+
+/* Grauer Hintergrundbereich für das Bild innerhalb der Karte */
+.card-image-wrapper {
+    height: 250px;
+    background: #f1f5f9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Skaliert das Bild passend in den Wrapper */
+.card-image {
+    width: 80%;
+    object-fit: contain;
+}
+
+/* Gelber Hintergrund für Karten, die ein Icon statt einem Bild haben (z.B. Rechner-Karte) */
+.card-icon-wrapper {
+    height: 250px;
+    background: #ffed00;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #1e293b;
+}
+
+/* Titel unter dem Icon in der gelben Karte */
+.icon-title {
+    margin-top: 15px;
+}
+
+/* Weißer Bereich für den Text am unteren Ende der Abteilungskarte */
+.card-body {
+    padding: 25px;
+    text-align: center;
+    background: white;
+}
+
+/* Untertitel in der Karte (z.B. "Sofas, Tische & Regale") */
+.card-subtitle {
+    color: #64748b;
+    font-size: 0.9rem;
+}
+
+/* Weißer, umrandeter Kasten für die 3 Vorteile (Schnelle Lieferung etc.) */
+.features-section {
+    background: white;
+    border-radius: 40px;
+    padding: 60px;
+    margin-bottom: 80px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 Spalten nebeneinander */
+    gap: 40px;
+    text-align: center;
+    border: 1px solid #f1f5f9;
+}
+
+/* Größe für die Emojis/Icons in den Vorteilen */
+.feature-icon {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+/* Titel eines Vorteils */
+.feature-title {
+    margin-bottom: 10px;
+}
+
+/* Textbeschreibung des Vorteils */
+.feature-text {
+    color: #64748b;
+    font-size: 0.9rem;
+}
+
+/* Anpassungen für Handys: Grid wird 1-spaltig, Buttons untereinander */
+@media (max-width: 768px) {
+    .features-section {
+        grid-template-columns: 1fr;
+    }
+    .hero-buttons {
+        flex-direction: column;
+    }
+}
+/*******************************************************************************
+ * ↑↑↑ INDEX ↑↑↑
+ ******************************************************************************/
+
+ /*******************************************************************************
+ * ↓↓↓ KASSE ↓↓↓
+ * Layout für die Checkout-Seite mit Lieferadresse und Bestellübersicht.
+ ******************************************************************************/
+
+/* Hauptabstand für die Kasse */
+.kasse-main {
+    padding: 40px 20px;
+}
+
+/* 2-Spalten-Layout für Desktop */
+.kasse-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: start;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* Dunkle Karten im Poco-Stil */
+.kasse-card {
+    background: #1e293b;
+    padding: 40px;
+    border-radius: 24px;
+    border: 1px solid #334155;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+/* Überschriften in den Karten */
+.kasse-title {
+    margin-bottom: 25px;
+    color: #ffffff;
+    font-size: 1.5rem;
+}
+
+/* Abstand der Eingabefelder */
+.kasse-input-group {
+    margin-bottom: 20px;
+}
+
+/* Felder nebeneinander (z.B. PLZ und Stadt) */
+.kasse-input-row {
+    display: flex;
+    gap: 15px;
+}
+
+/* Labels für die Inputs */
+.kasse-label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #cbd5e1;
+    font-size: 0.9rem;
+}
+
+/* Eingabefelder im Dark Mode */
+.kasse-input {
+    width: 100%;
+    padding: 12px 15px;
+    border-radius: 8px;
+    border: 1px solid #475569;
+    background: #0f172a;
+    color: white;
+    outline: none;
+    box-sizing: border-box;
+    transition: border-color 0.2s;
+}
+
+/* Roter Rand beim Auswählen des Feldes */
+.kasse-input:focus {
+    border-color: #e3000f;
+}
+
+/* Roter Bestell-Button */
+.kasse-submit-btn {
+    width: 100%;
+    padding: 15px;
+    background: #e3000f;
+    color: white;
+    border: none;
+    border-radius: 99px;
+    font-weight: bold;
+    cursor: pointer;
+    text-transform: uppercase;
+    margin-top: 10px;
+    transition: opacity 0.2s;
+}
+
+.kasse-submit-btn:hover {
+    opacity: 0.9;
+}
+
+/* Scrollbarer Bereich für die Artikel-Tabelle */
+.kasse-table-wrapper {
+    max-height: 300px;
+    overflow-y: auto;
+    margin-bottom: 20px;
+}
+
+/* Tabelle für die Übersicht */
+.kasse-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    color: #cbd5e1;
+}
+
+/* Tabellenkopf */
+.kasse-table th {
+    padding: 10px 0;
+    color: #94a3b8;
+    font-size: 0.9rem;
+    border-bottom: 2px solid #334155;
+}
+
+/* Tabellenzeilen */
+.kasse-table td {
+    padding: 12px 0;
+    font-size: 0.95rem;
+    border-bottom: 1px solid #334155;
+}
+
+/* Artikel-Preis in der Tabelle */
+.kasse-item-price {
+    font-weight: bold;
+    text-align: right;
+    color: #ffffff;
+}
+
+/* Bereich für die Gesamtsumme */
+.kasse-total-wrapper {
+    border-top: 2px solid #e3000f;
+    padding-top: 15px;
+    text-align: right;
+}
+
+/* Label für die Summe */
+.kasse-total-label {
+    font-size: 1rem;
+    color: #94a3b8;
+}
+
+/* Die große, rote Summe */
+.kasse-total-value {
+    font-size: 2.2rem;
+    color: #e3000f;
+    font-weight: 900;
+}
+
+/* AGB Hinweis */
+.kasse-agb {
+    font-size: 0.8rem;
+    color: #64748b;
+    margin-top: 20px;
+    text-align: right;
+}
+
+/* Mobile Anpassung */
+@media (max-width: 768px) {
+    .kasse-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/*******************************************************************************
+ * ↑↑↑ KASSE ↑↑↑
+ ******************************************************************************/
+
+/*******************************************************************************
+ * ↓↓↓ KATALOG ↓↓↓
+ * Layout für die digitale Prospekt-Ansicht und die Blätter-Navigation.
+ ******************************************************************************/
+
+/* Kopfbereich der Katalogseite */
+.katalog-hero {
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+/* Überschrift Katalog */
+.katalog-title {
+    font-size: 3rem;
+    color: #1e293b;
+}
+
+/* Einleitungstext Katalog */
+.katalog-subtitle {
+    color: #64748b;
+    font-size: 1.1rem;
+}
+
+/* Weißer Container, der das Katalogbild und die Navigation umschließt */
+.catalog-viewer {
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 40px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.05);
+    margin-bottom: 60px;
+}
+
+/* Zentriert den Inhalt im Viewer */
+.catalog-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+/* Rahmen um das eigentliche Prospekt-Bild */
+.catalog-preview {
+    width: 100%;
+    max-width: 600px;
+    border-radius: 12px;
+    overflow: hidden;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+}
+
+/* Passt das Prospektbild an den Container an */
+.catalog-img {
+    width: 100%;
+    display: block;
+}
+
+/* Styling für den Fall, dass ein Prospektbild nicht geladen werden kann */
+.catalog-missing {
+    padding: 100px;
+    text-align: center;
+    color: #94a3b8;
+}
+
+/* Container für die Zurück/Weiter Buttons */
+.catalog-pagination {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+/* Dunkler Button zum Zurückblättern */
+.btn-prev {
+    background: #1e293b;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 99px;
+}
+
+/* Roter Button zum Weiterblättern */
+.btn-next {
+    background: #e3000f;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 99px;
+}
+
+/* Deaktivierter Zustand, wenn man auf Seite 1 (Zurück) oder Seite 7 (Weiter) ist */
+.btn-disabled {
+    background: #cbd5e1 !important;
+    pointer-events: none;
+}
+
+/* Seitenanzeige (z.B. "1 / 7") */
+.catalog-page-info {
+    font-weight: 800;
+    font-size: 1.2rem;
+    color: #1e293b;
+}
+/*******************************************************************************
+ * ↑↑↑ KATALOG ↑↑↑
+ ******************************************************************************/
+
+
+/*******************************************************************************
+ * ↓↓↓ KONTAKT ↓↓↓
+ * Layout für das E-Mail-Formular und die Info-Karten (Telefon/Adresse).
+ ******************************************************************************/
+
+/* Kopfbereich der Kontaktseite */
+.kontakt-hero {
+    margin-bottom: 60px;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+/* Hauptüberschrift Kontakt */
+.kontakt-title {
+    font-size: 3rem;
+    color: #1e293b;
+}
+
+/* Einleitungstext Kontakt */
+.kontakt-subtitle {
+    max-width: 600px;
+    margin: 20px auto;
+    color: #64748b;
+    font-size: 1.1rem;
+}
+
+/* Teilt die Seite in 2 Spalten: Links die kleinen Info-Karten, rechts das Formular */
+.kontakt-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 40px;
+    margin-bottom: 80px;
+}
+
+/* Spalte für Telefon und Anfahrt */
+.kontakt-info-column {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+/* Styling einer einzelnen Info-Karte (z.B. "Rufen Sie uns an") */
+.kontakt-info-card {
+    padding: 30px;
+    text-align: left;
+    border-radius: 24px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+}
+
+/* Richtet das Icon und den Titel in der Info-Karte nebeneinander aus */
+.kontakt-icon-row {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+/* Roter quadratischer Hintergrund für das Telefon-Icon */
+.kontakt-icon-red {
+    background: #e3000f;
+    color: white;
+    padding: 10px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Dunkler quadratischer Hintergrund für das Adress-Icon */
+.kontakt-icon-dark {
+    background: #1e293b;
+    color: white;
+    padding: 10px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Titel neben dem Icon */
+.kontakt-info-title {
+    margin: 0;
+    color: #1e293b;
+}
+
+/* Kurzer Informationstext (z.B. Öffnungszeiten) */
+.kontakt-info-text {
+    color: #64748b;
+    margin-bottom: 5px;
+}
+
+/* Längerer Informationstext mit Zeilenumbrüchen (z.B. Adresse) */
+.kontakt-info-text-multiline {
+    color: #64748b;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* Roter, dicker Link für die Telefonnummer */
+.kontakt-phone-link {
+    font-size: 1.2rem;
+    font-weight: 800;
+    color: #e3000f;
+    text-decoration: none;
+}
+
+/* Die große weiße Box für das E-Mail-Formular auf der rechten Seite */
+.kontakt-form-card {
+    padding: 40px;
+    text-align: left;
+    border-radius: 24px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+/* Überschrift des Formulars */
+.kontakt-form-title {
+    margin-bottom: 25px;
+    color: #1e293b;
+}
+
+/* Grüne Erfolgsmeldung, die erscheint, wenn das Formular abgesendet wurde */
+.kontakt-success-msg {
+    padding: 15px;
+    background: #dcfce7;
+    color: #166534;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+/* Setzt Vorname und Nachname im Formular nebeneinander */
+.kontakt-form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+/* Abstand nach unten für Formularfelder */
+.kontakt-form-group {
+    margin-bottom: 20px;
+}
+
+/* Beschriftung (Label) über den Eingabefeldern */
+.kontakt-label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    font-size: 0.85rem;
+    color: #475569;
+}
+
+/* Styling für einzeilige Textfelder (Input) */
+.kontakt-input {
+    width: 100%;
+    padding: 12px 15px;
+    border-radius: 8px;
+    border: 1px solid #cbd5e1;
+    outline: none;
+    box-sizing: border-box;
+}
+
+/* Styling für das mehrzeilige Textfeld (Nachricht) */
+.kontakt-textarea {
+    width: 100%;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid #cbd5e1;
+    outline: none;
+    resize: none;
+    box-sizing: border-box;
+}
+
+/* Roter Senden-Button für das Formular */
+.kontakt-submit-btn {
+    width: 100%;
+    padding: 15px;
+    background: #e3000f;
+    color: white;
+    border: none;
+    border-radius: 99px;
+    font-weight: bold;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Handy-Ansicht: Formular und Info-Karten stehen untereinander */
+@media (max-width: 768px) {
+    .kontakt-grid {
+        grid-template-columns: 1fr;
+    }
+    .kontakt-form-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/*******************************************************************************
+ * ↑↑↑ KONTAKT ↑↑↑
+ ******************************************************************************/
+
+
+/*******************************************************************************
+ * ↓↓↓ KUECHE ↓↓↓
+ * Layout für die Anzeige der Produkte auf der Küchen-Seite.
+ ******************************************************************************/
+
+/* Kopfbereich der Küchenseite */
+.kueche-hero {
+    margin-bottom: 60px;
+    text-align: center;
+}
+
+/* Abstand zwischen den einzelnen Produkt-Reihen */
+.kueche-list {
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+}
+
+/* Eine horizontale Produkt-Karte (Bild links, Text rechts) */
+.kueche-product-row {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    background: #fff;
+    padding: 30px;
+    border-radius: 30px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.05);
+    scroll-margin-top: 120px; /* Hält Abstand zum Header beim Klicken auf Anker-Links */
+}
+
+/* Container für das Küchen-Bild */
+.kueche-img-wrapper {
+    flex: 1;
+    height: 350px;
+    background: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+/* Passt das Bild in den Container an */
+.kueche-img-actual {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* Gestrichelte Platzhalter-Box, falls ein Bild fehlt */
+.kueche-img-missing {
+    text-align: center;
+    color: #cbd5e1;
+    border: 2px dashed #e2e8f0;
+    padding: 50px;
+    border-radius: 20px;
+}
+
+/* Rechter Bereich der Produktreihe für Text und Buttons */
+.kueche-details {
+    flex: 1;
+    text-align: left;
+}
+
+/* Produktname */
+.kueche-title {
+    font-size: 2.2rem;
+    color: #1e293b;
+    margin-bottom: 15px;
+}
+
+/* Produktbeschreibung */
+.kueche-desc {
+    font-size: 1.1rem;
+    color: #64748b;
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+/* Roter, großer Produktpreis */
+.kueche-price {
+    font-size: 2rem;
+    color: #e3000f;
+    font-weight: 800;
+    margin-bottom: 30px;
+}
+
+/* Ordnet die beiden Kauf-Buttons (Kaufen & Warenkorb-Icon) nebeneinander an */
+.kueche-actions {
+    display: flex;
+    gap: 15px;
+}
+
+/* Formular für den Haupt-Kaufbutton (nimmt den meisten Platz ein) */
+.kueche-form-main {
+    flex: 1;
+}
+
+/* Roter "JETZT KAUFEN" Button */
+.kueche-btn-buy {
+    width: 100%;
+    background: #e3000f;
+    border: none;
+    color: white;
+    padding: 15px;
+    border-radius: 99px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+/* Formular für den kleinen, leisen Warenkorb-Button */
+.kueche-form-silent {
+    width: 60px;
+}
+
+/* Dunkelgrauer, kleiner Button mit dem Warenkorb-Icon */
+.kueche-btn-silent {
+    width: 100%;
+    height: 50px;
+    background: #64748b;
+    border: none;
+    color: white;
+    border-radius: 99px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Handy-Ansicht: Bild oben, Text und Buttons darunter */
+@media (max-width: 768px) {
+    .kueche-product-row {
+        flex-direction: column !important;
+    }
+}
+/*******************************************************************************
+ * ↑↑↑ KUECHE ↑↑↑
+ ******************************************************************************/
+
+
+/*******************************************************************************
+ * ↓↓↓ RECHNER ↓↓↓
+ * Formular für Längen-/Breiteneingabe und die Berechnungslogik.
+ ******************************************************************************/
+
+/* Entfernt die kleinen Standard-Pfeile (hoch/runter) in Zahlen-Eingabefeldern (Chrome, Safari, Edge) */
+input[type=number]::-webkit-outer-spin-button,
+input[type=number]::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+/* Entfernt die Pfeile in Firefox und stellt sicher, dass der Hintergrund der Inputs weiß bleibt */
+input[type=number] {
+    -moz-appearance: textfield; /* Firefox */
+    appearance: textfield;
+    background-color: #ffffff !important; /* Erzwingt Weiß */
+}
+
+/* Überschreibt die gelbe Farbe, die Browser verwenden, wenn sie Formulare automatisch ausfüllen (Autofill) */
+input:-webkit-autofill,
+input:-webkit-autofill:hover, 
+input:-webkit-autofill:focus {
+    -webkit-box-shadow: 0 0 0px 1000px #ffffff inset !important;
+    transition: background-color 5000s ease-in-out 0s;
+}
+
+/* Zentriert die Rechner-Karte vertikal und horizontal auf dem Bildschirm */
+.rechner-main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 70vh;
+    padding: 20px;
+}
+
+/* Die weiße Haupt-Karte für den Rechner */
+.rechner-card {
+    max-width: 450px;
+    width: 100%;
+    background: #ffffff;
+    border-radius: 24px;
+    padding: 40px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+    text-align: center;
+    border: 1px solid #f1f5f9;
+}
+
+/* Überschrift des Rechners */
+.rechner-title {
+    color: #1e293b;
+    font-size: 1.75rem;
+    margin-bottom: 8px;
+    font-weight: 800;
+}
+
+/* Untertitel des Rechners */
+.rechner-subtitle {
+    color: #64748b;
+    margin-bottom: 35px;
+    font-size: 0.95rem;
+}
+
+/* Gruppierung eines Labels und eines Eingabefeldes */
+.rechner-input-group {
+    width: 100%;
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+/* Beschriftung (z.B. "Raumlänge") */
+.rechner-label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 700;
+    color: #475569;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Wrapper, um das "m" (Meter) im Eingabefeld zu platzieren */
+.rechner-input-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+/* Das Eingabefeld für die Zahlen */
+.rechner-input {
+    width: 100%;
+    border-radius: 12px;
+    padding: 14px 18px;
+    border: 2px solid #e2e8f0;
+    font-size: 1rem;
+    outline: none;
+    background: #ffffff;
+    transition: all 0.2s ease;
+}
+
+/* Roter Rahmen, wenn man in das Feld klickt */
+.rechner-input:focus {
+    border-color: #e3000f;
+    box-shadow: 0 0 0 4px rgba(227, 0, 15, 0.1);
+}
+
+/* Das kleine "m" rechts im Eingabefeld */
+.rechner-unit-badge {
+    position: absolute;
+    right: 18px;
+    color: #94a3b8;
+    font-weight: 700;
+    pointer-events: none;
+}
+
+/* Der Berechnen-Button */
+.rechner-btn {
+    width: 100%;
+    background: #e3000f;
+    color: #ffffff;
+    padding: 16px;
+    border: none;
+    border-radius: 12px;
+    font-weight: 700;
+    font-size: 1rem;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: transform 0.1s active, opacity 0.2s;
+    margin-top: 10px;
+}
+
+/* Leichte Transparenz beim Hovern des Buttons */
+.rechner-btn:hover {
+    opacity: 0.9;
+}
+
+/* Button drückt sich beim Klicken optisch leicht ein */
+.rechner-btn:active {
+    transform: scale(0.98);
+}
+
+/* ↓↓↓ ergebnisanzeige ↓↓↓ */
+
+/* Knallige Box (Gelb/Rot) für die berechnete Quadratmeter-Zahl, taucht nach dem Berechnen auf */
+.rechner-result-box {
+    margin-top: 30px;
+    padding: 25px;
+    background: #ffed00; /* Poco-Gelb */
+    border: 3px solid #e3000f; /* Roter Rahmen */
+    border-radius: 20px;
+    box-shadow: 0 0 15px rgba(255, 237, 0, 0.3);
+    text-align: center;
+}
+
+/* Beschriftung "Gesamtfläche:" innerhalb der Box */
+.rechner-result-label {
+    display: block;
+    font-size: 14px;
+    font-weight: 800;
+    color: #1a1a1a; /* Schwarz für maximalen Kontrast auf dem Gelb */
+    text-transform: uppercase;
+    margin-bottom: 5px;
+}
+
+/* Die eigentliche Zahl des Ergebnisses (in Rot) */
+.rechner-result-value {
+    font-size: 2.5rem;
+    color: #e3000f; /* Knalliges Rot */
+    display: block;
+    font-weight: 900;
+}
+/* ↑↑↑ ergebnisanzeige ↑↑↑ */
+
+/*******************************************************************************
+ * ↑↑↑ RECHNER ↑↑↑
+ ******************************************************************************/
+
+
+/*******************************************************************************
+ * ↓↓↓ WARENKORB ↓↓↓
+ * Layout für die Liste der ausgewählten Produkte, Löschen-Buttons & Summe.
+ ******************************************************************************/
+
+/* Abstand um den Warenkorb herum */
+.cart-main {
+    padding: 40px 20px;
+}
+
+/* Der weiße Kasten, der den gesamten Warenkorb-Inhalt hält */
+.cart-card {
+    max-width: 700px; 
+    margin: 0 auto; 
+    background: #ffffff; 
+    padding: 40px; 
+    border-radius: 24px; 
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    border: 1px solid #f1f5f9;
+}
+
+/* Überschrift "Dein Warenkorb" */
+.cart-title {
+    text-align: center; 
+    margin-bottom: 30px; 
+    color: #1e293b;
+    font-size: 1.8rem;
+    font-weight: 800;
+}
+
+/* Setzt den Text der Artikel linksbündig */
+.cart-content {
+    text-align: left;
+}
+
+/* Eine einzelne Produktzeile im Warenkorb (inkl. Trennlinie unten) */
+.cart-item {
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    padding: 15px 0; 
+    border-bottom: 1px solid #f1f5f9;
+}
+
+/* Produktname in der Zeile */
+.cart-item-name {
+    font-weight: 600; 
+    display: block;
+    color: #1e293b;
+}
+
+/* Preisangabe in der Zeile (rot) */
+.cart-item-price {
+    color: #e3000f; 
+    font-weight: bold;
+}
+
+/* Das kleine 'x' zum Entfernen eines Produkts */
+.cart-remove-btn {
+    background: none; 
+    border: none; 
+    color: #94a3b8; 
+    cursor: pointer; 
+    font-size: 1.5rem;
+    line-height: 1;
+    transition: color 0.2s;
+}
+
+/* Entfernen-Button wird rot beim Darüberscrollen */
+.cart-remove-btn:hover {
+    color: #e3000f;
+}
+
+/* Bereich für die Anzeige der Gesamtsumme rechts unten */
+.cart-summary {
+    margin-top: 30px; 
+    text-align: right; 
+    font-size: 1.6rem; 
+    font-weight: 800;
+    color: #1e293b;
+}
+
+/* Die Zahl der Gesamtsumme (rot) */
+.cart-total-amount {
+    color: #e3000f;
+}
+
+/* Container für die Buttons ganz unten (Leeren & Kasse) */
+.cart-footer-actions {
+    margin-top: 40px; 
+    display: flex; 
+    gap: 15px;
+}
+
+/* Bereich für den Warenkorb-leeren-Button */
+.cart-form-empty {
+    flex: 1;
+}
+
+/* Grauer Button zum Leeren des kompletten Warenkorbs */
+.cart-btn-secondary {
+    width: 100%; 
+    background: #64748b; 
+    border: none; 
+    color: white; 
+    padding: 15px; 
+    border-radius: 99px; 
+    cursor: pointer; 
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: opacity 0.2s;
+}
+
+/* Roter, größerer Button zum Checkout (Zur Kasse) */
+.cart-btn-primary {
+    flex: 2; 
+    text-decoration: none; 
+    background: #e3000f; 
+    color: white; 
+    padding: 15px; 
+    border-radius: 99px; 
+    text-align: center; 
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: opacity 0.2s;
+}
+
+/* Hover-Effekte für beide Buttons am Ende */
+.cart-btn-secondary:hover,
+.cart-btn-primary:hover {
+    opacity: 0.9;
+}
+
+/* Ansicht, wenn noch keine Produkte im Warenkorb liegen */
+.cart-empty-state {
+    text-align: center; 
+    padding: 40px 0;
+}
+
+/* Hinweis-Text bei leerem Warenkorb */
+.cart-empty-state p {
+    color: #64748b; 
+    margin-bottom: 20px;
+    font-size: 1.1rem;
+}
+
+/* Dunkler Button, um zurück zum Shop zu gehen */
+.cart-btn-back {
+    text-decoration: none; 
+    background: #1e293b; 
+    color: white; 
+    padding: 12px 30px; 
+    border-radius: 99px;
+    display: inline-block;
+    font-weight: 600;
+}
+
+/* Handy-Ansicht: Buttons unten stehen untereinander statt nebeneinander */
+@media (max-width: 480px) {
+    .cart-footer-actions {
+        flex-direction: column;
+    }
+}
+/*******************************************************************************
+ * ↑↑↑ WARENKORB ↑↑↑
+ ******************************************************************************/
+
+
+/*******************************************************************************
+ * ↓↓↓ PRODUKTLISTE ↓↓↓
+ * Generelles Layout für die Präsentation von Produkten mit Bild und Details.
+ * Wird typischerweise auf wohnzimmer.php etc. verwendet.
+ ******************************************************************************/
+
+/* Abstand unten für die gesamte Produktseite */
+.product-main {
+    padding-bottom: 60px;
+}
+
+/* Kopfbereich der Produktseite */
+.product-hero {
+    margin-bottom: 60px;
+    text-align: center;
+}
+
+/* Überschrift (z.B. "Wohnzimmer-Highlights") */
+.product-hero h1 {
+    font-size: 2.5rem;
+    color: #1e293b;
+    margin-bottom: 10px;
+}
+
+/* Container, der alle Produktzeilen untereinander hält */
+.product-list {
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+}
+
+/* Einzelne weiße Box für ein komplettes Produkt (Bild + Info) */
+.product-row {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 30px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.05);
+    scroll-margin-top: 100px;
+}
+
+/* Klasse, um bei jedem zweiten Produkt das Bild auf die rechte Seite zu schieben (Zickzack-Muster) */
+.row-reverse {
+    flex-direction: row-reverse;
+}
+
+/* Linker Bereich (bzw. rechter Bereich) für das Produktbild */
+.product-image-container {
+    flex: 1;
+    height: 350px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+/* Skaliert das Produktbild passend in den Container */
+.product-img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* Platzhalter mit gestricheltem Rand, falls das Bild nicht gefunden wird */
+.product-image-placeholder {
+    text-align: center;
+    color: #cbd5e1;
+    border: 2px dashed #e2e8f0;
+    padding: 50px;
+    border-radius: 20px;
+}
+
+/* Textbereich neben dem Bild */
+.product-details {
+    flex: 1;
+    text-align: left;
+}
+
+/* Name des Produkts */
+.product-name {
+    font-size: 2.2rem;
+    color: #1e293b;
+    margin-bottom: 15px;
+    font-weight: 800;
+}
+
+/* Beschreibungstext des Produkts */
+.product-desc {
+    font-size: 1.1rem;
+    color: #64748b;
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+/* Roter Preis des Produkts */
+.product-price {
+    font-size: 2rem;
+    color: #e3000f;
+    font-weight: 800;
+    margin-bottom: 30px;
+}
+
+/* Container für die Kauf-Buttons nebeneinander */
+.product-actions {
+    display: flex;
+    gap: 15px;
+}
+
+/* Formular für den großen Kaufen-Button */
+.form-buy {
+    flex: 1;
+}
+
+/* Großer roter "JETZT KAUFEN" Button */
+.btn-buy {
+    width: 100%;
+    background: #e3000f;
+    border: none;
+    color: white;
+    padding: 15px;
+    border-radius: 99px;
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 1rem;
+    text-transform: uppercase;
+    transition: opacity 0.2s;
+}
+
+/* Formular für den kleinen Warenkorb-Button */
+.form-cart-icon {
+    width: 60px;
+}
+
+/* Grauer, quadratisch wirkender runder Button mit dem Warenkorb-Symbol ("leises Hinzufügen") */
+.btn-icon-cart {
+    width: 100%;
+    height: 50px;
+    background: #64748b;
+    border: none;
+    color: white;
+    border-radius: 99px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: opacity 0.2s;
+}
+
+/* Hover-Effekte für die Kauf-Buttons */
+.btn-buy:hover, .btn-icon-cart:hover {
+    opacity: 0.9;
+}
+
+/* Handy-Ansicht für die Produktliste: Schaltet das Zickzack-Muster aus und packt Bild und Text untereinander */
+@media (max-width: 768px) {
+    .product-row, .row-reverse {
+        flex-direction: column;
+        padding: 20px;
+    }
+    
+    .product-image-container {
+        height: 250px;
+    }
+    
+    .product-name {
+        font-size: 1.8rem;
+    }
+}
+/*******************************************************************************
+ * ↑↑↑ PRODUKTLISTE ↑↑↑
+ ******************************************************************************/

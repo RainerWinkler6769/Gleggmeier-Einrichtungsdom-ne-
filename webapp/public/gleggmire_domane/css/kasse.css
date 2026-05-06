@@ -1,0 +1,173 @@
+/*******************************************************************************
+ * ↓↓↓ KASSE ↓↓↓
+ * Layout für die Checkout-Seite mit Lieferadresse und Bestellübersicht.
+ ******************************************************************************/
+
+/* Hauptabstand für die Kasse */
+.kasse-main {
+    padding: 40px 20px;
+}
+
+/* 2-Spalten-Layout für Desktop */
+.kasse-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: start;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* Karten passen sich nun dem Theme an */
+.kasse-card {
+    background: var(--bg-card);
+    padding: 40px;
+    border-radius: 24px;
+    border: 1px solid var(--border-color);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    transition: background-color 0.3s ease;
+}
+
+/* Anpassung für dunkle Karten im Darkmode */
+.theme-dark .kasse-card {
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+/* Überschriften in den Karten */
+.kasse-title {
+    margin-bottom: 25px;
+    color: var(--text-main);
+    font-size: 1.5rem;
+}
+
+/* Abstand der Eingabefelder */
+.kasse-input-group {
+    margin-bottom: 20px;
+}
+
+/* Felder nebeneinander (z.B. PLZ und Stadt) */
+.kasse-input-row {
+    display: flex;
+    gap: 15px;
+}
+
+/* Labels für die Inputs */
+.kasse-label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+
+/* Eingabefelder passen sich dem Modus an */
+.kasse-input {
+    width: 100%;
+    padding: 12px 15px;
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+    background: var(--bg-body);
+    color: var(--text-main);
+    outline: none;
+    box-sizing: border-box;
+    transition: border-color 0.2s, background-color 0.3s;
+}
+
+/* Roter Rand beim Auswählen des Feldes */
+.kasse-input:focus {
+    border-color: #e3000f;
+}
+
+/* Roter Bestell-Button */
+.kasse-submit-btn {
+    width: 100%;
+    padding: 15px;
+    background: #e3000f;
+    color: white;
+    border: none;
+    border-radius: 99px;
+    font-weight: bold;
+    cursor: pointer;
+    text-transform: uppercase;
+    margin-top: 10px;
+    transition: opacity 0.2s;
+}
+
+.kasse-submit-btn:hover {
+    opacity: 0.9;
+}
+
+/* Scrollbarer Bereich für die Artikel-Tabelle */
+.kasse-table-wrapper {
+    max-height: 300px;
+    overflow-y: auto;
+    margin-bottom: 20px;
+}
+
+/* Tabelle für die Übersicht */
+.kasse-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    color: var(--text-main);
+}
+
+/* Tabellenkopf */
+.kasse-table th {
+    padding: 10px 0;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    border-bottom: 2px solid var(--border-color);
+}
+
+/* Tabellenzeilen */
+.kasse-table td {
+    padding: 12px 0;
+    font-size: 0.95rem;
+    border-bottom: 1px solid var(--border-color);
+}
+
+/* Artikel-Preis in der Tabelle */
+.kasse-item-price {
+    font-weight: bold;
+    text-align: right;
+    color: var(--text-main);
+}
+
+/* Bereich für die Gesamtsumme */
+.kasse-total-wrapper {
+    border-top: 2px solid #e3000f;
+    padding-top: 15px;
+    text-align: right;
+}
+
+/* Label für die Summe */
+.kasse-total-label {
+    font-size: 1rem;
+    color: var(--text-muted);
+}
+
+/* Die große, rote Summe */
+.kasse-total-value {
+    font-size: 2.2rem;
+    color: #e3000f;
+    font-weight: 900;
+}
+
+/* AGB Hinweis */
+.kasse-agb {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    margin-top: 20px;
+    text-align: right;
+}
+
+/* Mobile Anpassung */
+@media (max-width: 768px) {
+    .kasse-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/*******************************************************************************
+ * ↑↑↑ KASSE ↑↑↑
+ ******************************************************************************/

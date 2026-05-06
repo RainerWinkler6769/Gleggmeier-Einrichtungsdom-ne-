@@ -15,6 +15,7 @@
 3. **[MARSCHPLAN.md](marschplaene/HAUPTMARSCHPLAN.md)** - Phasen, Milestones, Zeitplan
 
 ### 🧪 Anleitungen & Live-Tests
+- **[live-test-setup.md](live-test-setup.md)** - Umgebung vorbereiten, Dienste starten, Browserzugriff
 - **[anleitungen/java-live-test.md](anleitungen/java-live-test.md)** - Java-App kompilieren, Modell-Tests & GUI starten
 
 ### 🔧 Prozesse & Governance

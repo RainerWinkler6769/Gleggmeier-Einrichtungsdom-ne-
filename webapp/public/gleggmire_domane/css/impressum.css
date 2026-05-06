@@ -1,0 +1,51 @@
+/*******************************************************************************
+ * ↓↓↓ IMPRESSUM ↓↓↓
+ * Layout für die Text-Karten und rechtlichen Abschnitte.
+ ******************************************************************************/
+
+/* Container für den Impressum-Text mit dynamischem Hintergrund */
+.impressum-card {
+    max-width: 800px;
+    margin: 40px auto;
+    background: var(--bg-card);
+    padding: 50px;
+    border-radius: 30px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.05);
+    text-align: left;
+    border: 1px solid var(--border-color);
+    transition: background-color 0.3s ease;
+}
+
+/* Hauptüberschrift mit dynamischer Textfarbe */
+.impressum-title {
+    color: var(--text-main);
+    margin-bottom: 30px;
+    border-bottom: 4px solid #e3000f;
+    display: inline-block;
+}
+
+/* Abstand zwischen den einzelnen rechtlichen Absätzen */
+.impressum-section {
+    margin-bottom: 30px;
+}
+
+/* Zwischenüberschriften mit dynamischer Textfarbe */
+.impressum-subtitle {
+    font-size: 1.2rem;
+    color: var(--text-main);
+}
+
+/* Standard-Textfarbe im Impressum (gedecktes Grau/Blau) */
+.impressum-text {
+    color: var(--text-muted);
+}
+
+/* Kleinerer Text für rechtliche Hinweise */
+.impressum-text-small {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    line-height: 1.6;
+}
+/*******************************************************************************
+ * ↑↑↑ IMPRESSUM ↑↑↑
+ ******************************************************************************/

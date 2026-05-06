@@ -37,7 +37,11 @@ head -n 5 /tmp/php_index.html
 echo "[test] Pruefe MySQL in Container..."
 docker compose exec -T mysql mysql -u"${MYSQL_USER:-appuser}" -p"${MYSQL_PASSWORD:-apppassword}" "${MYSQL_DATABASE:-appdb}" -e "SELECT COUNT(*) AS demo_items_count FROM demo_items;"
 
-echo "[test] Starte Java-Smoke-Test..."
-./scripts/test-java.sh
+if find src -name '*.java' | grep -q .; then
+  echo "[test] Starte Java-Smoke-Test..."
+  ./scripts/test-java.sh
+else
+  echo "[test] Kein Java-Quellcode gefunden. Java-Smoketest übersprungen."
+fi
 
 echo "[test] Alle Checks erfolgreich"

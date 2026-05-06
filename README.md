@@ -63,6 +63,7 @@ Data Layer (MySQL - Persistent Storage)
 | [ARCHITEKTUR.md](docs/handbuch/ARCHITEKTUR.md) | Technische Architektur & Diagramme |
 | [Handbuch Index](docs/handbuch/INDEX.md) | Übersicht aller Dokumentationen |
 | [README.md](docs/handbuch/README.md) | Quick-Start & Übersicht |
+| [live-test-setup.md](docs/handbuch/live-test-setup.md) | Schritt-für-Schritt Live-Test-Setup für Webapp & DB |
 | [legacy-analysis/README.md](legacy-analysis/README.md) | 🔒 **Legacy-Code Analyse** (Upload & Analyse) |
 
 ---
@@ -103,8 +104,8 @@ bash scripts/start-services.sh
 ```
 
 ### 4. Services im Browser öffnen
-- **Web Frontend:** http://localhost:8000
-- **Python API:** http://localhost:5000
+- **Web Frontend:** http://localhost:8080
+- **Python API:** http://localhost:8000
 - **MySQL:** localhost:3306
 
 ---

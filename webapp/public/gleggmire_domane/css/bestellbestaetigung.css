@@ -1,0 +1,55 @@
+/*******************************************************************************
+ * ↓↓↓ BESTELLBESTAETIGUNG ↓↓↓
+ * Styles für die Karte und das grüne Häkchen nach einem erfolgreichen Kauf.
+ ******************************************************************************/
+
+/* Hauptcontainer für die Erfolgsmeldung: zentriert, weißer Hintergrund, abgerundete Ecken */
+.order-success-card {
+    max-width: 600px;
+    margin: 80px auto;
+    text-align: center;
+    padding: 50px;
+    border-radius: 30px;
+    background: white;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.05);
+}
+
+/* Runder, hellgrüner Hintergrund für das Bestätigungs-Icon (Häkchen) */
+.success-icon-wrapper {
+    background: #dcfce7;
+    color: #166534;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px auto;
+}
+
+/* Überschrift der Erfolgsmeldung */
+.success-title {
+    color: #1e293b;
+    margin-bottom: 20px;
+}
+
+/* Fließtext der Erfolgsmeldung mit angenehmer Zeilenhöhe */
+.success-text {
+    color: #64748b;
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+/* Roter Button, um zurück zum Shop zu gelangen */
+.success-btn {
+    background: #e3000f;
+    color: white;
+    padding: 15px 40px;
+    border-radius: 99px;
+    text-decoration: none;
+    font-weight: bold;
+}
+/*******************************************************************************
+ * ↑↑↑ BESTELLBESTAETIGUNG ↑↑↑
+ ******************************************************************************/

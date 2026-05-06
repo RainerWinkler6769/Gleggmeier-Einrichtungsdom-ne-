@@ -1,0 +1,183 @@
+/* ==========================================================================
+   1. LAYOUT & ZENTRIERUNG (Für die Login-Seite)
+   ========================================================================== */
+
+/* Zentriert den gesamten Inhalt (Login-Box) vertikal und horizontal */
+.profil-login-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 60vh; /* Nimmt 60% der Bildschirmhöhe ein für perfekte Mitte */
+    flex-direction: column;
+}
+
+/* ==========================================================================
+   2. LOGIN-BOX DESIGN (Das "schwere" Poco-Design)
+   ========================================================================== */
+
+/* Die Box selbst */
+.login-box-custom {
+    background: var(--bg-card); /* Passt sich Hell/Dunkel an */
+    width: 100%;
+    max-width: 420px; /* Schön schmal */
+    padding: 40px;
+    border-radius: 16px; /* Abgerundete Ecken */
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2); /* Fetter 3D-Schatten */
+    border-top: 5px solid #e3000f; /* Poco-Rot als fetter Balken oben */
+    border-bottom: 5px solid #ffed00; /* Poco-Gelb unten */
+    text-align: center;
+    box-sizing: border-box;
+}
+
+/* Titel in der Login-Box */
+.login-box-custom h2 {
+    color: var(--text-main);
+    font-size: 2rem;
+    margin-bottom: 25px;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.rechner-input-group {
+    width: 100%;
+    margin: 0 0 20px 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Eingabefeld (Passwort) */
+.rechner-input {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 2px solid var(--border-color);
+    border-radius: 8px;
+    background: var(--bg-body);
+    color: var(--text-main);
+    font-size: 1.2rem;
+    text-align: center; /* Text in die Mitte */
+    transition: all 0.3s ease;
+    box-sizing: border-box; /* Verhindert das Herausragen */
+}
+
+/* Effekt, wenn man ins Passwortfeld klickt */
+.rechner-input:focus {
+    border-color: #e3000f; /* Roter Rand */
+    outline: none;
+    box-shadow: 0 0 10px rgba(227, 0, 15, 0.2);
+}
+
+/* Der fette Einloggen-Button */
+.btn-login-poco {
+    background: #e3000f; /* Poco Rot */
+    color: #ffffff;
+    width: 100%;
+    padding: 16px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 0 #99000a; /* 3D-Button-Effekt */
+    box-sizing: border-box; /* Verhindert das Herausragen */
+}
+
+/* Klick-Effekt beim Button */
+.btn-login-poco:active {
+    transform: translateY(4px); /* Drückt sich nach unten */
+    box-shadow: none;
+}
+
+.btn-login-poco:hover {
+    background: #cc000d;
+}
+
+/* ==========================================================================
+   3. TABELLEN DESIGN (Für die Bestellübersicht)
+   ========================================================================== */
+
+/* Rahmen um die Tabelle (verhindert Überlaufen auf Handy) */
+.table-wrapper { 
+    border-radius: 12px; 
+    overflow: hidden; 
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08); 
+    margin-top: 20px; 
+    border: 1px solid var(--border-color);
+}
+
+/* Die Tabelle selbst */
+.profil-table { 
+    width: 100%; 
+    border-collapse: collapse; 
+    background: var(--bg-card); 
+}
+
+/* Der gelbe Poco-Tabellenkopf */
+.profil-table thead { 
+    background: #5c5c5c; 
+    color: #000000; 
+    font-weight: 900; 
+    text-transform: uppercase; 
+    font-size: 0.9rem; 
+}
+
+/* Abstand und Linien in den Zellen */
+.profil-table th, .profil-table td { 
+    padding: 18px 20px; 
+    border-bottom: 1px solid var(--border-color); 
+    text-align: left; 
+    color: var(--text-main);
+}
+
+/* Zeilen-Effekt beim Drüberfahren (Hover) */
+.profil-table tbody tr:hover { 
+    background: rgba(255, 237, 0, 0.05); /* Leichter Gelbschimmer */
+    transition: 0.2s; 
+}
+
+/* Preis-Spalte besonders hervorheben */
+.price-cell { 
+    color: #e3000f !important; /* Immer Rot */
+    font-weight: 900; 
+    font-size: 1.2rem; 
+}
+
+/* ==========================================================================
+   4. BUTTONS IN DER TABELLE (Löschen & Logout)
+   ========================================================================== */
+
+/* Logout Button (Oben rechts) */
+.btn-logout {
+    color: #e3000f;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 10px 20px;
+    border: 2px solid #e3000f;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.btn-logout:hover {
+    background: #e3000f;
+    color: #fff;
+}
+
+/* Löschen Button (Mülleimer) */
+.btn-delete { 
+    background: rgba(227, 0, 15, 0.1); 
+    color: #e3000f; 
+    padding: 8px 15px; 
+    border-radius: 6px; 
+    text-decoration: none; 
+    font-weight: bold; 
+    transition: 0.3s; 
+}
+
+.btn-delete:hover { 
+    background: #e3000f; 
+    color: #ffffff; 
+    box-shadow: 0 4px 10px rgba(227, 0, 15, 0.3); 
+}
