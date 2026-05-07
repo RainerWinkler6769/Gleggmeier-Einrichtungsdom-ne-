@@ -37,3 +37,153 @@ pre {
   border-radius: 10px;
   overflow: auto;
 }
+
+/* Kontaktseite und allgemeine Komponenten */
+.kontakt-hero {
+  padding: 2rem 0 1.5rem;
+  text-align: center;
+}
+.kontakt-title {
+  font-size: 2.2rem;
+  margin: 0;
+  letter-spacing: -0.03em;
+}
+.kontakt-subtitle {
+  margin-top: 0.5rem;
+  color: #48657e;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.6;
+}
+.kontakt-grid {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: 1.1fr 0.9fr;
+}
+.kontakt-info-column {
+  display: grid;
+  gap: 1.5rem;
+}
+.kontakt-info-card,
+.kontakt-form-card {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 1.5rem;
+  box-shadow: 0 16px 40px rgba(15, 40, 70, 0.08);
+  border: 1px solid rgba(43, 103, 175, 0.08);
+}
+.kontakt-icon-row {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.85rem;
+}
+.kontakt-icon-red,
+.kontakt-icon-dark {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+}
+.kontakt-icon-red {
+  background: #eaf1ff;
+  color: #1d4ed8;
+}
+.kontakt-icon-dark {
+  background: #eef7f2;
+  color: #0f766e;
+}
+.kontakt-info-title {
+  margin: 0;
+  font-size: 1.1rem;
+  letter-spacing: -0.02em;
+}
+.kontakt-info-text,
+.kontakt-info-text-multiline {
+  margin: 0.45rem 0 0;
+  color: #4d657c;
+  line-height: 1.7;
+}
+.kontakt-phone-link {
+  display: inline-block;
+  margin-top: 0.9rem;
+  color: #1c56d9;
+  text-decoration: none;
+}
+.kontakt-form-title {
+  margin-top: 0;
+  margin-bottom: 1.1rem;
+  font-size: 1.4rem;
+}
+.kontakt-form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+.kontakt-form-group {
+  margin-top: 1rem;
+}
+.kontakt-label {
+  display: block;
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 0.35rem;
+  color: #4f6275;
+}
+.kontakt-input,
+.kontakt-textarea {
+  width: 100%;
+  border: 1px solid #d7e3ef;
+  border-radius: 12px;
+  padding: 0.85rem 1rem;
+  font-size: 0.95rem;
+  color: #16233b;
+  outline: none;
+  background: #f9fbff;
+}
+.kontakt-input:focus,
+.kontakt-textarea:focus {
+  border-color: #5c8cff;
+  box-shadow: 0 0 0 4px rgba(77, 118, 255, 0.08);
+}
+.kontakt-textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+.kontakt-submit-btn {
+  margin-top: 1.2rem;
+  width: 100%;
+  padding: 0.95rem 1rem;
+  border-radius: 14px;
+  background: #1366d6;
+  color: #ffffff;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+.site-footer {
+  margin-top: 2rem;
+  padding: 1.2rem 0;
+  text-align: center;
+  color: #2f4e72;
+}
+.footer-nav {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 0.8rem;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+.footer-link {
+  color: #1c56d9;
+  text-decoration: none;
+}
+@media (max-width: 850px) {
+  .kontakt-grid,
+  .kontakt-form-grid {
+    grid-template-columns: 1fr;
+  }
+}

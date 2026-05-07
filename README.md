@@ -192,6 +192,10 @@ Mehr Details im [PFLICHTENHEFT.md](docs/handbuch/PFLICHTENHEFT.md#fa6-sicherheit
 4. Pull Request mit Beschreibung
 5. Code Review & Merge
 
+### Git-Hook Setup
+- Führe `bash scripts/setup-githooks.sh` aus, um lokale Git-Hooks zu aktivieren.
+- Der Hook verhindert direkte Commits auf `main` und erzwingt Branch-Namen wie `feature/*`, `bugfix/*` oder `hotfix/*`.
+
 ### Style Guide
 - Clean Code Prinzipien
 - DRY (Don't Repeat Yourself)

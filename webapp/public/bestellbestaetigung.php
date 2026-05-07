@@ -33,7 +33,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && !empty($_SESSION['cart'])) {
 }
 
 if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
-    header("Location: start.php");
+    header("Location: index.php");
     exit();
 }
 
@@ -55,8 +55,7 @@ include 'layouts/header.php';
             Deine Bestellung bei der Poco Domäne war erfolgreich.<br>
             Eine Bestätigung wurde an <strong><?php echo $email; ?></strong> gesendet.
         </p>
-        <a href="start.php" class="btn success-btn">WEITER EINKAUFEN</a>
-    </div>
+        <a href="index.php" class="btn success-btn">WEITER EINKAUFEN</a>
 </main>
 
 <?php include 'layouts/footer.php'; ?>

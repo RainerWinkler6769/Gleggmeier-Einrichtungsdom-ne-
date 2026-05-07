@@ -3,6 +3,7 @@ const btn = document.getElementById("refreshBtn");
 const apiBaseUrl = window.PYTHON_API_URL || "http://localhost:8000";
 
 async function loadStatus() {
+  if (!output) return;
   output.textContent = "Lade...";
   try {
     const [healthResp, jsonResp] = await Promise.all([
@@ -19,5 +20,7 @@ async function loadStatus() {
   }
 }
 
-btn.addEventListener("click", loadStatus);
-loadStatus();
+if (btn && output) {
+  btn.addEventListener("click", loadStatus);
+  loadStatus();
+}

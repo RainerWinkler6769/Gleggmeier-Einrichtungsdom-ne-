@@ -62,6 +62,8 @@ ls routinen/langfristig/        # Jährlich/Strategisch
 - **[prozesse/review-prozess.md](prozesse/review-prozess.md)** - Review & Genehmigung
 - **[prozesse/routine-aktualisieren.md](prozesse/routine-aktualisieren.md)** - Bestehende Routine ändern
 - **[prozesse/qualitaets-gates-automatisierung.md](prozesse/qualitaets-gates-automatisierung.md)** - Automatische Pflicht-Gates
+- **[prozesse/branch-strategy.md](prozesse/branch-strategy.md)** - Branch-Strategie & Git-Hook-Setup
+- **[prozesse/korrekturbericht.md](prozesse/korrekturbericht.md)** - Korrektur- und Optimierungsreport
 
 ### 📐 Templates & Beispiele
 - **[templates/ROUTINE-TEMPLATE.md](templates/ROUTINE-TEMPLATE.md)** - Standard-Vorlage für alle Routinen

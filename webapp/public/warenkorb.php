@@ -10,7 +10,7 @@ if (isset($_POST['add']) || isset($_POST['add_silent'])) {
         'preis' => $_POST['p_preis']
     ];
     if (isset($_POST['add_silent'])) {
-        $url = isset($_SERVER['HTTP_REFERER']) ? $_SERVER['HTTP_REFERER'] : 'start.php';
+        $url = isset($_SERVER['HTTP_REFERER']) ? $_SERVER['HTTP_REFERER'] : 'index.php';
         if (isset($_GET['pos'])) {
             $url = strtok($url, '#') . "#" . $_GET['pos'];
         }
@@ -87,7 +87,7 @@ include 'layouts/header.php';
         <?php else: ?>
             <div class="cart-empty-state">
                 <p>Dein Warenkorb ist aktuell noch leer.</p>
-                <a href="start.php" class="btn cart-btn-back">ZURÜCK ZUM SHOP</a>
+                <a href="index.php" class="btn cart-btn-back">ZURÜCK ZUM SHOP</a>
             </div>
         <?php endif; ?>
     </div>

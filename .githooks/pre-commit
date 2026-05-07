@@ -1,0 +1,21 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+git_root=$(git rev-parse --show-toplevel)
+current_branch=$(git rev-parse --abbrev-ref HEAD)
+
+allowed_prefixes=("feature/" "bugfix/" "hotfix/" "release/" "develop" "main")
+
+if [[ "$current_branch" == "main" ]]; then
+  echo "ERROR: Direkte Commits auf 'main' sind nicht erlaubt. Bitte erstelle einen Feature-Branch." >&2
+  exit 1
+fi
+
+for prefix in "${allowed_prefixes[@]}"; do
+  if [[ "$current_branch" == "$prefix" || "$current_branch" == "$prefix"* ]]; then
+    exit 0
+  fi
+done
+
+echo "ERROR: Ungültiger Branch-Name '$current_branch'. Bitte verwende einen Branch mit einem der Prefixe: ${allowed_prefixes[*]}" >&2
+exit 1
