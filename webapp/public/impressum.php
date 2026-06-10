@@ -1,4 +1,7 @@
-<?php include 'layouts/header.php'; ?>
+<?php 
+// Bindet das Kopfzeilen-Layout der Website ein
+include 'layouts/header.php'; 
+?>
 
 <main class="container">
     <div class="calculator-card impressum-card">
@@ -47,4 +50,7 @@
     </div>
 </main>
 
-<?php include 'layouts/footer.php'; ?>
+<?php 
+// Bindet das Fußzeilen-Layout der Website ein
+include 'layouts/footer.php'; 
+?>

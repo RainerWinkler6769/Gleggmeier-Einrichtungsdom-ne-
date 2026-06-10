@@ -9,6 +9,97 @@
     text-align: center;
 }
 
+/* ==========================================================================
+   NEU: Such- und Sortierbereich (1000x Cooler - Neon & Sleek)
+   ========================================================================== */
+.search-sort-section {
+    background: var(--bg-card) !important;
+    border: 1px solid var(--border-color) !important;
+    box-shadow: 0 10px 30px var(--border-nav) !important;
+    border-radius: 24px !important;
+    padding: 30px !important;
+    margin-bottom: 60px !important;
+    backdrop-filter: blur(10px); /* Sanfter Glass-Effekt */
+    transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.4s ease;
+}
+
+.search-sort-section:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 20px 40px var(--border-nav), 0 0 20px rgba(227, 0, 15, 0.05) !important;
+}
+
+.search-sort-section label {
+    color: var(--text-muted);
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin-bottom: 10px !important;
+    font-weight: 800 !important;
+}
+
+/* Premium Eingabefelder */
+.search-sort-section input[type="text"],
+.search-sort-section select {
+    appearance: none;
+    background-color: var(--bg-body);
+    color: var(--text-main);
+    border: 2px solid var(--border-color) !important;
+    border-radius: 99px !important; 
+    padding: 14px 24px !important;
+    font-size: 1rem;
+    font-weight: 600;
+    outline: none;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+/* Neon Glow beim Klicken */
+.search-sort-section input[type="text"]:focus,
+.search-sort-section select:focus {
+    border-color: #e3000f !important;
+    box-shadow: 0 0 15px rgba(227, 0, 15, 0.3), inset 0 0 5px rgba(227, 0, 15, 0.1) !important;
+    background-color: var(--bg-card);
+}
+
+/* Roter Such-Button mit Gradient */
+.search-sort-section button[type="submit"] {
+    background: linear-gradient(135deg, #ff0f23 0%, #c4000b 100%) !important;
+    border-radius: 99px !important;
+    font-weight: 800;
+    letter-spacing: 1px;
+    border: none !important;
+    color: white !important;
+    padding: 14px 28px !important;
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.search-sort-section button[type="submit"]:hover {
+    transform: translateY(-3px) scale(1.02);
+    box-shadow: 0 10px 20px rgba(227, 0, 15, 0.4) !important;
+}
+
+/* Der graue Zurücksetzen-Button */
+.search-sort-section a.btn {
+    background-color: var(--bg-cart-btn) !important;
+    color: var(--text-main) !important;
+    border: 2px solid transparent !important;
+    border-radius: 99px !important;
+    font-weight: bold;
+    padding: 12px 28px !important;
+    transition: all 0.3s ease;
+    text-decoration: none;
+}
+
+.search-sort-section a.btn:hover {
+    background-color: var(--bg-body) !important;
+    border-color: var(--text-muted) !important;
+    transform: translateY(-2px);
+}
+
+/* ==========================================================================
+   Produkt-Liste & Karten (Sleek & Modern)
+   ========================================================================== */
+
 /* Abstand zwischen den einzelnen Produkt-Reihen */
 .kueche-list {
     display: flex;
@@ -24,8 +115,15 @@
     background: var(--bg-card);
     padding: 30px;
     border-radius: 30px;
-    box-shadow: 0 10px 40px rgba(0,0,0,0.05);
-    scroll-margin-top: 120px; /* Hält Abstand zum Header beim Klicken auf Anker-Links */
+    box-shadow: 0 10px 30px var(--border-nav); 
+    scroll-margin-top: 120px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Schwebender Hover-Effekt für die Karten */
+.kueche-product-row:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 50px var(--border-nav);
 }
 
 /* Container für das Küchen-Bild */
@@ -44,6 +142,12 @@
     width: 100%;
     height: 100%;
     object-fit: contain;
+    transition: transform 0.5s ease;
+}
+
+/* Leichter Zoom ins Bild, wenn man über die Karte fährt */
+.kueche-product-row:hover .kueche-img-actual {
+    transform: scale(1.03);
 }
 
 /* Gestrichelte Platzhalter-Box, falls ein Bild fehlt */
@@ -106,6 +210,12 @@
     cursor: pointer;
     font-weight: bold;
     font-size: 1rem;
+    transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.kueche-btn-buy:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(227, 0, 15, 0.3);
 }
 
 /* Formular für den kleinen, leisen Warenkorb-Button */
@@ -125,12 +235,28 @@
     display: flex;
     align-items: center;
     justify-content: center;
+    transition: all 0.3s ease;
+}
+
+.kueche-btn-silent:hover {
+    background: var(--hover-cart-btn);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px var(--border-nav);
 }
 
 /* Handy-Ansicht: Bild oben, Text und Buttons darunter */
 @media (max-width: 768px) {
     .kueche-product-row {
         flex-direction: column !important;
+        padding: 20px;
+    }
+    
+    .kueche-actions {
+        flex-direction: column;
+    }
+    
+    .kueche-form-silent {
+        width: 100%;
     }
 }
 /*******************************************************************************

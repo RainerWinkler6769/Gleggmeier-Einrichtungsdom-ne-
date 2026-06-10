@@ -1,4 +1,7 @@
-<?php include 'layouts/header.php'; ?>
+<?php 
+// Bindet das Kopfzeilen-Layout der Website ein
+include 'layouts/header.php'; 
+?>
 
 <main class="container">
     <section class="hero katalog-hero">
@@ -11,10 +14,14 @@
         <div id="catalog-container" class="catalog-container">
             
             <?php
+            // Holt die aktuelle Seitenzahl aus der URL (z.B. ?page=3), Standard ist Seite 1
             $currentPage = isset($_GET['page']) ? intval($_GET['page']) : 1;
+            
+            // Begrenzt die Seitenzahl, damit sie sich immer zwischen 1 und 7 bewegt
             if ($currentPage < 1) $currentPage = 1;
             if ($currentPage > 7) $currentPage = 7;
 
+            // Dynamischer Pfad zum Prospektbild (z.B. "img/p1.png")
             $imageName = "p" . $currentPage . ".png"; 
             $imagePath = "img/" . $imageName;
             ?>
@@ -56,4 +63,7 @@
     </div>
 </main>
 
-<?php include 'layouts/footer.php'; ?>
+<?php 
+// Bindet das Fußzeilen-Layout der Website ein
+include 'layouts/footer.php'; 
+?>

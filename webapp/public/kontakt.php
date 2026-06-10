@@ -1,4 +1,7 @@
-<?php include 'layouts/header.php'; ?>
+<?php 
+// Bindet das Kopfzeilen-Layout der Website ein
+include 'layouts/header.php'; 
+?>
 
 <main class="container">
     <section class="hero kontakt-hero">
@@ -43,6 +46,7 @@
             <h2 class="kontakt-form-title">Kontaktformular</h2>
             
             <?php 
+            // Wenn das Formular per POST abgeschickt wurde, wird eine Erfolgsmeldung ausgegeben
             if ($_SERVER["REQUEST_METHOD"] == "POST") {
                 echo "<div class='kontakt-success-msg'>Vielen Dank! Ihre Nachricht wurde erfolgreich versendet.</div>";
             }
@@ -78,4 +82,7 @@
     </div>
 </main>
 
-<?php include 'layouts/footer.php'; ?>
+<?php 
+// Bindet das Fußzeilen-Layout der Website ein
+include 'layouts/footer.php'; 
+?>

@@ -10,7 +10,7 @@
     text-align: center;
     padding: 50px;
     border-radius: 30px;
-    background: white;
+    background: var(--bg-card);
     box-shadow: 0 10px 40px rgba(0,0,0,0.05);
 }
 
@@ -29,7 +29,7 @@
 
 /* Überschrift der Erfolgsmeldung */
 .success-title {
-    color: #1e293b;
+    color: var(--bg-title);
     margin-bottom: 20px;
 }
 
